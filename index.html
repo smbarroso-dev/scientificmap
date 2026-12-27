@@ -292,7 +292,7 @@ input:focus,textarea:focus{border-color:var(--ink);outline:none}
 <div id="out" aria-live="polite">
 <p><b>Falta só um passo.</b> Toque em "Abrir no meu e-mail" e envie a mensagem que já vem pronta. Se o e-mail não abrir, use os botões abaixo para copiar o texto e o endereço de envio.</p>
 <pre id="out-t"></pre>
-<div class="fa"><a class="btn red" id="mailto" href="mailto:Prof.sheilabarroso@gmail.com" target="_blank" rel="noopener">Abrir no meu e-mail</a><button class="btn" type="button" id="copy">Copiar texto</button><button class="btn" type="button" id="copym">Copiar endereço</button></div>
+<div class="fa"><a class="btn red" id="mailto" href="mailto:smbarroso.dev@gmail.com" target="_blank" rel="noopener">Abrir no meu e-mail</a><button class="btn" type="button" id="copy">Copiar texto</button><button class="btn" type="button" id="copym">Copiar endereço</button></div>
 </div>
 </form>
 </div>
@@ -537,9 +537,9 @@ f.addEventListener('submit',e=>{e.preventDefault();
 const v=id=>$('#'+id).value.trim();
 const t=`Indicação de espaço para o Scientific Map\n\nEspaço: ${v('f-nome')}\nLocal: ${v('f-local')||'-'}\nSite/rede: ${v('f-link')||'-'}\nO que oferece: ${v('f-ativ')||'-'}\n\nIndicado por: ${v('f-quem')||'-'} (${v('f-mail')||'sem e-mail'})`;
 $('#out-t').textContent=t;$('#out').style.display='block';
-$('#mailto').href='mailto:Prof.sheilabarroso@gmail.com?subject='+encodeURIComponent('Indicação de espaço: '+v('f-nome'))+'&body='+encodeURIComponent(t);
+$('#mailto').href='mailto:smbarroso.dev@gmail.com?subject='+encodeURIComponent('Indicação de espaço: '+v('f-nome'))+'&body='+encodeURIComponent(t);
 $('#out').scrollIntoView({block:'nearest'});});
-$('#copym').addEventListener('click',async()=>{const b=$('#copym');try{await navigator.clipboard.writeText('Prof.sheilabarroso@gmail.com');b.textContent='Endereço copiado'}catch(e){b.textContent='Prof.sheilabarroso@gmail.com'}setTimeout(()=>b.textContent='Copiar endereço',3000)});
+$('#copym').addEventListener('click',async()=>{const b=$('#copym');try{await navigator.clipboard.writeText('smbarroso.dev@gmail.com');b.textContent='Endereço copiado'}catch(e){b.textContent='smbarroso.dev@gmail.com'}setTimeout(()=>b.textContent='Copiar endereço',3000)});
 $('#copy').addEventListener('click',async()=>{const b=$('#copy');try{await navigator.clipboard.writeText($('#out-t').textContent);b.textContent='Copiado'}catch(e){b.textContent='Selecione e copie o texto acima'}setTimeout(()=>b.textContent='Copiar texto',2500)});
 }
 </script>
